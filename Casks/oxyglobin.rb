@@ -1,6 +1,6 @@
 cask "oxyglobin" do
-  version "0.10.0"
-  sha256 "e7ad6bd32b3fa3b073b144b255e8f82f554f8a37f6f38782d9bfa5bd0880671f"
+  version "0.10.1"
+  sha256 "cd7f98491616617b1ce6790d961cc0667114ea7e51f2b5fd3ee5f1d72d4eb3c4"
 
   url "https://github.com/layernine-dev/oxyglobin/releases/download/v#{version}/Oxyglobin-#{version}.dmg"
   name "Oxyglobin"
