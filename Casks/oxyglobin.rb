@@ -1,6 +1,6 @@
 cask "oxyglobin" do
-  version "0.8.1"
-  sha256 "0470abeb7e602a4dfb875c6dc87f220dcb357171dc2a09b3f96e03f7e11e37f2"
+  version "0.9.0"
+  sha256 "42efea5e5870d1b1a411773d99b66a8a1f738474134ac4421f64d71a4f2d0522"
 
   url "https://github.com/layernine-dev/oxyglobin/releases/download/v#{version}/Oxyglobin-#{version}.dmg"
   name "Oxyglobin"
@@ -14,7 +14,7 @@ cask "oxyglobin" do
 
   auto_updates true
   depends_on arch: :arm64
-  depends_on macos: :sequoia
+  depends_on macos: :tahoe
 
   app "Oxyglobin.app"
 
